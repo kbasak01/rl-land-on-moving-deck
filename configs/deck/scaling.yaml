@@ -1,0 +1,4 @@
+# Froude scaling, lambda = L_model / L_full = 1 / lam_inverse. Lengths scale with lambda, times and
+# velocities with sqrt(lambda), accelerations and angles with 1.
+lam_inverse: 25.0
+gravity_m_s2: 9.80665

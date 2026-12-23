@@ -1,0 +1,31 @@
+# Deck motion of the S175 container ship at SS5 from the Marine Systems Simulator (MSS) strip-theory
+# RAOs. Used for evaluation only.
+sea_state:
+  name: SS5
+  hs_m: 3.3
+  tp_s: 9.7
+  gamma: 3.3
+
+headings_deg: [180.0, 135.0]   # 180 head seas, 135 bow-quartering
+speeds_kn: [0.0, 6.0, 12.0]
+seeds: [0, 1, 2]
+
+record:                        # full scale
+  fs_hz: 10.0
+  duration_s: 600.0
+  t_start_s: 120.0
+
+# Two wave grids: MSS's own, over [0, omega_max], and the band of the JONSWAP corpus.
+grids:
+  n_components: 299
+  corpus_band_rad_s: [0.2, 2.5]
+  mss_omega_max_rad_s: 2.5
+
+vessel:
+  mat_path: third_party/deck-motion-forecast/mss/upstream/HYDRO/vessels_shipx/s175/s175.mat
+  speed_index: 0               # zero-speed RAOs; forward speed enters through the encounter frequency
+
+match_tolerance:
+  hs_rel: 0.05
+  tz_rel: 0.05
+  tz_over_tp: 0.778

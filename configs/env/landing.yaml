@@ -1,0 +1,33 @@
+# The landing environment. Lengths, speeds and times are model scale (lambda = 1/25): one model
+# second is five full-scale seconds.
+physics_freq_hz: 240
+ctrl_freq_hz: 30
+
+episode_len_s: 12.0          # `timeout` without a touchdown by then
+dwell_grace_s: 0.5           # extra time so that a late touchdown can complete its dwell
+
+# Action: a world-frame velocity setpoint in [-1, 1]^3 times v_max_m_s.
+v_max_m_s: 1.5
+v_max_is_norm_cap: true      # cap the speed, not each axis
+yaw_setpoint_deg: 0.0
+
+platform:
+  # kinematic: pose and velocity of the plate are written from the deck motion every physics step.
+  # constraint: the plate follows through a fixed joint.
+  driver: kinematic
+  half_extents_m: [0.40, 0.26, 0.01]   # 20 m x 13 m flight deck at full scale
+  deck_origin_m: [0.0, 0.0, 1.0]       # mean deck point (x bow, y port, z up)
+  mass_kg: 1000.0
+  constraint_max_force_n: 1.0e6        # constraint driver only
+  lateral_friction: 0.5                # PyBullet multiplies both bodies' coefficients
+  restitution: 0.0
+
+init:
+  height_above_deck_m: [0.6, 1.0]
+  lateral_m: 0.3                       # uniform in [-a, a] in x and in y
+
+# Leaving these bounds, relative to the pad centre, is a crash.
+bounds:
+  rel_xy_max_m: 3.0
+  rel_z_max_m: 3.0
+  below_deck_m: 0.3

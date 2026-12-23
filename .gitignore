@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.ruff_cache/
+/artifacts/
+
+# Per-episode rows are rebuilt by scripts/evaluate.py; two files are shipped as references.
+results/**/episodes.csv
+results/**/episodes.csv.gz
+!results/baselines/episodes.csv.gz
+!results/learned/episodes.csv.gz

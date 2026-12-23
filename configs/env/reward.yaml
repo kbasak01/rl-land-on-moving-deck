@@ -1,0 +1,13 @@
+# Default reward weights; the training configs override them.
+w_progress: 10.0             # decrease of the distance to the pad
+w_vz: 2.0                    # closing speed above v_safe_m_s below gate_height_m
+v_safe_m_s: 0.3
+gate_height_m: 0.25
+w_smooth: 0.05               # change of the action
+w_time: 0.01                 # per step
+
+r_success: 50.0
+r_hard_landing: 10.0         # penalties are given as magnitudes
+r_off_pad: 10.0
+r_bounce: 10.0
+r_crash: 25.0

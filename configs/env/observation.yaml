@@ -1,0 +1,9 @@
+# Observation blocks and their clipping bounds.
+include_last_action: true
+include_contact: true
+
+max_body_rate_rad_s: 20.0
+max_velocity_m_s: 10.0
+max_rel_position_m: 5.0
+max_rel_velocity_m_s: 10.0
+max_height_m: 5.0

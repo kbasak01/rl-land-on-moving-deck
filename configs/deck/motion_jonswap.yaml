@@ -1,0 +1,8 @@
+# JONSWAP deck motion from deck-motion-forecast, and the rates it is sampled at.
+sim_config: ../../third_party/deck-motion-forecast/configs/sim/corpus.yaml
+
+physics_freq_hz: 240.0       # model scale
+ctrl_freq_hz: 30.0           # model scale
+
+forecast_fs_hz: 10.0         # full scale
+forecast_lookback_samples: 200

@@ -1,0 +1,20 @@
+# Landing outcome criteria, model scale. Classes are matched in this order:
+# crash, off_pad, hard_landing, bounce, success, timeout.
+
+# A success needs all four.
+rel_vertical_velocity_max_m_s: 0.5   # closing speed at first contact
+vz_component: deck_normal            # measured along the deck normal
+lateral_offset_max_m: 0.10           # drone centre to pad centre, in the deck plane
+relative_tilt_max_deg: 15.0          # drone body z against the deck normal
+contact_dwell_min_s: 0.5             # contact held after touchdown
+contact_loss_grace_s: 0.05           # shorter contact losses do not end the dwell
+
+crash_tilt_deg: 60.0                 # loss of control, against world up
+crash_tilt_component: absolute
+hard_landing_includes_relative_tilt: true
+
+# Touchdown detectors.
+tunnelling_penetration_m: 0.005      # deeper penetration is flagged as tunnelling
+contact_normal_force_min_n: 1.0e-4   # PyBullet also reports contacts before surfaces touch
+analytic_contact_margin_m: 0.001
+detector_disagreement_window_s: 0.0333333333333333

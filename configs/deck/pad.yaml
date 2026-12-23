@@ -1,0 +1,9 @@
+# Landing pads. r_pad_frac is the pad position from the ship's centre of gravity, as a fraction
+# of the ship length (x bow, y port, z up).
+radius_model_m: 0.15
+
+pads:
+  - name: aft
+    r_pad_frac: [-0.4, 0.0, 0.0]
+  - name: cg
+    r_pad_frac: [0.0, 0.0, 0.0]
