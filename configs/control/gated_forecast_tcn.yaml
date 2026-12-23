@@ -1,0 +1,13 @@
+# gated_forecast with a quantile TCN as the forecaster.
+gains_from: pid_feedforward.yaml
+
+hover_height_m: 0.3          # clearance above the pad while waiting
+hover_kp_per_s: 2.0          # (m/s)/m on the hover-height error
+hover_speed_max_m_s: 0.4     # cap on the hover-height correction
+hover_tolerance_m: 0.05      # commit only within this of the hover height
+
+thresholds: permissive       # quiescence limits of deck-motion-forecast: permissive or strict
+fallback_commit_s: null      # commit after this many seconds regardless; null waits until timeout
+
+forecaster_dir: artifacts/dmf/tcn_quantile   # written by scripts/fit_forecasters.py
+interval: [0.05, 0.95]       # quantile levels of the forecast band

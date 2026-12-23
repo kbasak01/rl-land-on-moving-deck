@@ -1,0 +1,9 @@
+# pid_track_descend plus feedforward of the pad velocity. Base controller of residual PPO.
+kp_xy_per_s: 1.9560189517214894      # (m/s)/m
+ki_xy_per_s2: 0.9541415357962251     # (m/s)/(m s)
+integral_limit_m_s: 0.1               # per-axis clamp on the integral term
+lateral_speed_max_m_s: 0.5
+commit_radius_m: 0.0344609023630619  # descend inside this lateral error
+release_factor: 2.0                   # stop descending beyond release_factor * commit_radius_m
+descent_rate_m_s: 0.20716235280036926
+k_ff: 1.081741817947477               # feedforward gain on the pad velocity

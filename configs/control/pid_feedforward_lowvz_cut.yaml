@@ -1,0 +1,3 @@
+# pid_feedforward_lowvz, plus a throttle cut once the observation reports contact.
+gains_from: pid_feedforward_lowvz.yaml
+cut_speed_m_s: 1.5           # downward setpoint added along the deck normal after contact

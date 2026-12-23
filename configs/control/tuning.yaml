@@ -1,0 +1,7 @@
+# Fixed episodes from the tune pool: frigate, SS3-SS5, headings 45/135/180 deg, realization
+# seeds 27-31. The gains and the RL hyperparameters were selected on this draw, and training
+# evaluates on it. It is disjoint from the training pool and from every evaluation list.
+tuning_seed: 20260923
+sea_states: [SS3, SS4, SS5]
+episodes_per_sea_state: 60
+pad: aft

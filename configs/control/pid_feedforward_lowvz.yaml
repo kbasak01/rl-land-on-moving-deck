@@ -1,0 +1,9 @@
+# pid_feedforward with the gain set that touches down most softly.
+kp_xy_per_s: 1.4012840571813285      # (m/s)/m
+ki_xy_per_s2: 0.8979697581380606     # (m/s)/(m s)
+integral_limit_m_s: 0.1               # per-axis clamp on the integral term
+lateral_speed_max_m_s: 0.5
+commit_radius_m: 0.0711192973703146  # descend inside this lateral error
+release_factor: 2.0                   # stop descending beyond release_factor * commit_radius_m
+descent_rate_m_s: 0.11144125740975142
+k_ff: 0.9547040911391378               # feedforward gain on the pad velocity
