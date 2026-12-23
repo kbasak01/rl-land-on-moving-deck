@@ -1,0 +1,13 @@
+method,seed,provider,n_obs,max_abs_err,tolerance,passed
+ppo,0,CPUExecutionProvider,5000,3.5762786865234375e-07,0.0001,True
+ppo,0,CUDAExecutionProvider,5000,4.76837158203125e-07,0.0001,True
+ppo,0,TensorrtExecutionProvider,5000,5.364418029785156e-07,0.0001,True
+ppo,4,CPUExecutionProvider,5000,3.5762786865234375e-07,0.0001,True
+ppo,4,CUDAExecutionProvider,5000,4.76837158203125e-07,0.0001,True
+ppo,4,TensorrtExecutionProvider,5000,8.344650268554688e-07,0.0001,True
+residual_ppo_forecast,0,CPUExecutionProvider,5000,8.344650268554688e-07,0.0001,True
+residual_ppo_forecast,0,CUDAExecutionProvider,5000,9.5367431640625e-07,0.0001,True
+residual_ppo_forecast,0,TensorrtExecutionProvider,5000,8.940696716308594e-07,0.0001,True
+residual_ppo_forecast,4,CPUExecutionProvider,5000,7.152557373046875e-07,0.0001,True
+residual_ppo_forecast,4,CUDAExecutionProvider,5000,8.344650268554688e-07,0.0001,True
+residual_ppo_forecast,4,TensorrtExecutionProvider,5000,7.897615432739258e-07,0.0001,True

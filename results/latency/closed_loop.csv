@@ -1,0 +1,5 @@
+method,seed,n_episodes,n_same_outcome,changed,max_steps_difference
+ppo,0,50,49,SS6/10:hard_landing->success,15
+ppo,4,50,49,SS6/9:success->hard_landing,13
+residual_ppo_forecast,0,50,50,,1
+residual_ppo_forecast,4,50,49,SS6/10:success->hard_landing,14

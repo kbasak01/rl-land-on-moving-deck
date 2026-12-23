@@ -1,0 +1,10 @@
+method,seed,component,n_steps,p50_ms,p99_ms,p99_fraction_of_period
+ppo,4,obs_build,3107,0.089643,0.147767,0.00443301
+ppo,4,policy_onnx,3107,0.095225,0.176366,0.00529099
+ppo,4,total,3107,0.186375,0.300022,0.00900067
+residual_ppo_forecast,4,obs_build,3746,0.091628,0.145356,0.00436067
+residual_ppo_forecast,4,forecaster,3746,0.525156,0.693033,0.020791
+residual_ppo_forecast,4,policy_onnx,3746,0.100763,0.175647,0.00526941
+residual_ppo_forecast,4,base_controller,3746,0.097904,0.153617,0.00460852
+residual_ppo_forecast,4,compose,3746,0.019902,0.0450268,0.0013508
+residual_ppo_forecast,4,total,3746,0.846292,1.12954,0.0338862

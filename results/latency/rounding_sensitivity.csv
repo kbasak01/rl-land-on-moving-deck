@@ -1,0 +1,5 @@
+method,seed,ss,n_episodes,changed_onnx_cpu,changed_onnx_cuda,n_perturbations,changed_perturbed_min,changed_perturbed_median,changed_perturbed_max,changed_under_any_perturbation,success_change_perturbed_min,success_change_perturbed_max
+ppo,0,SS6,200,4,3,20,0,2.0,5,9,-3,1
+ppo,4,SS6,200,4,4,20,1,3.0,6,12,-3,1
+residual_ppo_forecast,0,SS6,200,4,5,20,2,4.0,8,16,-5,1
+residual_ppo_forecast,4,SS6,200,4,6,20,2,5.0,9,16,-1,3
