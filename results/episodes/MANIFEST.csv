@@ -1,0 +1,6 @@
+file,regime,rows,n_cells,cells,n_per_cell,generator_seed,draw,pad,frac_in_training_distribution
+id.parquet,id,800,4,SS3|SS4|SS5|SS6,200,20260924,balanced_round_robin,aft,0.5625
+unseen_seastate.parquet,unseen_seastate,200,1,SS6,200,20260924,balanced_round_robin,aft,0.0
+unseen_heading.parquet,unseen_heading,800,4,SS3|SS4|SS5|SS6,200,20260924,balanced_round_robin,aft,0.0
+unseen_vessel.parquet,unseen_vessel,800,4,SS3|SS4|SS5|SS6,200,20260924,balanced_round_robin,aft,0.0
+static.parquet,static,200,1,static,200,20260924,balanced_round_robin,aft,0.0

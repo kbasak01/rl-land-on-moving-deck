@@ -1,0 +1,25 @@
+method,pad,regime,ss,n_seeds,n_episodes,success,success_lo,success_hi,interval,p95_closing_m_s,p95_closing_lo,p95_closing_hi,n_crash,n_off_pad,n_hard_landing,n_bounce,n_timeout,n_success_tunnelled
+ppo,aft,mss_transfer,SS5/mss:mss,5,1000,1.0,1.0,1.0,bootstrap over seeds,0.2674725049816562,0.26531749251703624,0.27099452893962267,0,0,0,0,0,0
+ppo,aft,mss_transfer_corpus,SS5/mss:corpus,5,1000,1.0,1.0,1.0,bootstrap over seeds,0.2689211177707417,0.263811702207587,0.27100043183187844,0,0,0,0,0,0
+sac,aft,mss_transfer,SS5/mss:mss,5,1000,0.9783333333333334,0.965,0.9933333333333333,bootstrap over seeds,0.44171467123692176,0.39301808152607065,0.4637528642077833,0,1,20,0,0,15
+sac,aft,mss_transfer_corpus,SS5/mss:corpus,5,1000,0.9783333333333332,0.9466666666666667,0.9966666666666667,bootstrap over seeds,0.44027462552103197,0.38914332553413117,0.5000841381459712,0,0,25,1,0,10
+residual_ppo,aft,mss_transfer,SS5/mss:mss,5,1000,1.0,1.0,1.0,bootstrap over seeds,0.27016351301267033,0.2692345081429066,0.273209152065768,0,0,0,0,0,0
+residual_ppo,aft,mss_transfer_corpus,SS5/mss:corpus,5,1000,1.0,1.0,1.0,bootstrap over seeds,0.27240413171468286,0.2699501721385707,0.2748378808953705,0,0,0,0,0,0
+ppo_forecast,aft,mss_transfer,SS5/mss:mss,5,1000,1.0,1.0,1.0,bootstrap over seeds,0.2779042476493741,0.27321523493568317,0.28274521978773365,0,0,0,0,0,0
+ppo_forecast,aft,mss_transfer_corpus,SS5/mss:corpus,5,1000,1.0,1.0,1.0,bootstrap over seeds,0.27433400114080303,0.2672941026523245,0.2806974611097665,0,0,0,0,0,0
+residual_ppo_forecast,aft,mss_transfer,SS5/mss:mss,5,1000,1.0,1.0,1.0,bootstrap over seeds,0.27879978425609947,0.27669044743767574,0.282853299960327,0,0,0,0,0,0
+residual_ppo_forecast,aft,mss_transfer_corpus,SS5/mss:corpus,5,1000,1.0,1.0,1.0,bootstrap over seeds,0.27734576630365554,0.27531424268753785,0.2816342792698567,0,0,0,0,0,0
+ppo_sinusoid,aft,mss_transfer,SS5/mss:mss,5,1000,1.0,1.0,1.0,bootstrap over seeds,0.2755941079637539,0.2692444006317404,0.2786879646920685,0,0,0,0,0,0
+ppo_sinusoid,aft,mss_transfer_corpus,SS5/mss:corpus,5,1000,1.0,1.0,1.0,bootstrap over seeds,0.2761023163794971,0.2718485655091925,0.27682960770866494,0,0,0,0,0,0
+pid_track_descend,aft,mss_transfer,SS5/mss:mss,1,200,0.915,0.8681041292843443,0.9462542498225244,Wilson,0.48570827524076277,,,0,0,8,9,0,0
+pid_track_descend,aft,mss_transfer_corpus,SS5/mss:corpus,1,200,0.96,0.923067931799067,0.9795943679338476,Wilson,0.45269435761682425,,,0,0,0,8,0,0
+pid_feedforward,aft,mss_transfer,SS5/mss:mss,1,200,1.0,0.9811546736227335,1.0,Wilson,0.2412103218343891,,,0,0,0,0,0,0
+pid_feedforward,aft,mss_transfer_corpus,SS5/mss:corpus,1,200,1.0,0.9811546736227335,1.0,Wilson,0.24009246049912975,,,0,0,0,0,0,0
+pid_feedforward_lowvz,aft,mss_transfer,SS5/mss:mss,1,200,0.995,0.9722262956021069,0.9991168312843989,Wilson,0.14932223114231452,,,0,0,0,1,0,0
+pid_feedforward_lowvz,aft,mss_transfer_corpus,SS5/mss:corpus,1,200,0.99,0.9642782382838231,0.9972533418664555,Wilson,0.16325131985213504,,,0,0,0,2,0,0
+pid_feedforward_lowvz_cut,aft,mss_transfer,SS5/mss:mss,1,200,0.995,0.9722262956021069,0.9991168312843989,Wilson,0.14932223114231452,,,0,0,0,1,0,0
+pid_feedforward_lowvz_cut,aft,mss_transfer_corpus,SS5/mss:corpus,1,200,0.99,0.9642782382838231,0.9972533418664555,Wilson,0.16325131985213504,,,0,0,0,2,0,0
+gated,aft,mss_transfer,SS5/mss:mss,1,200,1.0,0.9811546736227335,1.0,Wilson,0.23736648436192273,,,0,0,0,0,0,0
+gated,aft,mss_transfer_corpus,SS5/mss:corpus,1,200,0.99,0.9642782382838231,0.9972533418664555,Wilson,0.23638129012188674,,,0,0,0,0,2,0
+oracle_gated,aft,mss_transfer,SS5/mss:mss,1,200,1.0,0.9811546736227335,1.0,Wilson,0.2409685006408939,,,0,0,0,0,0,0
+oracle_gated,aft,mss_transfer_corpus,SS5/mss:corpus,1,200,0.99,0.9642782382838231,0.9972533418664555,Wilson,0.2403310187707491,,,0,0,0,0,2,0

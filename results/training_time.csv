@@ -1,0 +1,7 @@
+method,million_steps,seeds,mean_hours_per_seed
+ppo,10,5,3.0
+sac,2,5,12.1
+residual_ppo,10,5,3.3
+ppo_forecast,10,5,5.6
+residual_ppo_forecast,10,5,5.3
+ppo_sinusoid,10,5,2.4

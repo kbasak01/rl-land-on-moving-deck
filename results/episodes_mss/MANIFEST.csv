@@ -1,0 +1,3 @@
+file,regime,rows,n_cells,cells,n_per_cell,generator_seed,draw,pad,frac_in_training_distribution
+mss_transfer.parquet,mss_transfer,200,1,SS5/mss:mss,200,20261001,balanced_round_robin,aft,0.0
+mss_transfer_corpus.parquet,mss_transfer_corpus,200,1,SS5/mss:corpus,200,20261001,balanced_round_robin,aft,0.0
